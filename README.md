@@ -4,20 +4,22 @@ Every download from the ITWD course in Crescendo, in one place.
 
 ## Download
 
-**[Download ITWD-Exercise-Files.zip](https://github.com/Applaud-Technologies/ITWD-Exercise-Files/releases/latest/download/ITWD-Exercise-Files.zip)** (about 200 KB)
+1. On this page, click the green **Code** button near the top.
+2. Choose **Download ZIP**.
+3. Extract the ZIP and open the `ITWD-Exercise-Files-main` folder inside it.
 
-No GitHub account is needed.
+No GitHub account is needed. You can also try the [direct ZIP download](https://github.com/Applaud-Technologies/ITWD-Exercise-Files/releases/latest/download/ITWD-Exercise-Files.zip), but some workplace networks block it, while the **Code** button usually works.
 
 ## Getting started
 
-1. **Extract the ZIP first.** Right-click `ITWD-Exercise-Files.zip`, choose **Extract All...**, and pick a folder you can find again, such as Documents. Pages opened straight from inside the ZIP won't work properly.
+1. **Extract the ZIP first.** Right-click the ZIP you downloaded, choose **Extract All...**, and pick a folder you can find again, such as Documents. Pages opened straight from inside the ZIP won't work properly.
 2. **Find your lesson.** Open the module folder, then the folder whose name matches the lesson or exercise title in Crescendo. For example, the files for the *Block Elements* lesson in *Module 02 HTML* are in:
    `Module 02 HTML / 01 Lesson - Block Elements / block-elements-examples`
 3. **Open the files.** Double-click an `.html` file to see it in your browser. To read or edit the code, open Visual Studio Code, choose **File > Open Folder...**, and select that lesson's folder.
 
 For exercises, copy the folder somewhere else (for example, a "My Work" folder) and work in the copy, so you always have a clean original.
 
-`README.txt` inside the ZIP has the same instructions plus a list of every folder.
+`README.txt` has the same instructions plus a list of every folder.
 
 ## Modules
 
