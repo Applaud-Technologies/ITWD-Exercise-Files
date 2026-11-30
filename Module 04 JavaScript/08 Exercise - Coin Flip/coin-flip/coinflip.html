@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Flip</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <main class="container py-4">
+        <h1>Coin Flip</h1>
+        <p>Let's flip a coin! Choose heads or tails:</p>
+        <div class="d-flex gap-2 mb-3">
+            <button type="button" id="heads-button" class="btn btn-primary">Heads</button>
+            <button type="button" id="tails-button" class="btn btn-primary">Tails</button>
+        </div>
+        <p id="message" class="fs-5" aria-live="polite"></p>
+        <p id="score"></p>
+    </main>
+    <script src="coinflip.js"></script>
+</body>
+</html>

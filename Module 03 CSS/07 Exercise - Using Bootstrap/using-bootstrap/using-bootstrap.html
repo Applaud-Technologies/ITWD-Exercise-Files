@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <title>Bootstrap Exercise</title>
+    <style>
+      /* push the content down so the fixed navbar doesn't cover it */
+      body {
+        padding-top: 56px;
+        padding-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. Make this a navbar that is fixed to the top, expands on medium or larger screens and has a dark background (see the bg-* classes). data-bs-theme="dark" already gives it light text. -->
+    <nav class="" data-bs-theme="dark">
+      <!-- 2. Give the navbar contents a full-width container so they get some padding -->
+      <div class="">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarsExampleDefault">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Link</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Dropdown</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+          </ul>
+          <!-- 3. Lay out this search form's input and button side by side in a row (see the flex utilities) -->
+          <form class="" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- 4. Make this a hero banner: lots of padding top and bottom, a margin below it and a light grey background (see the spacing and background utilities) -->
+      <div class="">
+        <!-- 5. Center the hero content in a responsive container -->
+        <div class="">
+          <h1 class="display-3">Hello, world!</h1>
+          <p>This is a template for a simple marketing or informational website. It includes a large callout called a hero and three supporting pieces of content. Use it as a starting point to create something more unique.</p>
+          <p>
+            <!-- 6. Make this link look like a large primary button -->
+            <a class="" href="#" role="button">Learn more &raquo;</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="container">
+        <!-- 7. Make these 3 equal columns on medium or larger screens (stacked on smaller screens) -->
+        <div class="">
+          <div class="">
+            <h2>Heading</h2>
+            <p>Donec id elit non mi porta gravida at eget metus. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Etiam porta sem malesuada magna mollis euismod. Donec sed odio dui.</p>
+            <p>
+              <!-- 8. Make each "View details" link look like a secondary button -->
+              <a class="" href="#" role="button">View details &raquo;</a>
+            </p>
+          </div>
+          <div class="">
+            <h2>Heading</h2>
+            <p>Donec id elit non mi porta gravida at eget metus. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Etiam porta sem malesuada magna mollis euismod. Donec sed odio dui.</p>
+            <p>
+              <a class="" href="#" role="button">View details &raquo;</a>
+            </p>
+          </div>
+          <div class="">
+            <h2>Heading</h2>
+            <p>Donec sed odio dui. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Vestibulum id ligula porta felis euismod semper. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>
+            <p>
+              <a class="" href="#" role="button">View details &raquo;</a>
+            </p>
+          </div>
+        </div>
+
+        <hr>
+      </div>
+    </main>
+
+    <!-- 9. Make the footer the same width as the heading and text columns above -->
+    <footer class="">
+      <p>&copy; Company</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

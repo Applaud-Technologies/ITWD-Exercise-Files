@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Number Analyzer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <main class="container py-4">
+        <h1>Number Analyzer</h1>
+        <p class="lead">Add at least three positive numbers, then analyze them.</p>
+
+        <!-- Input and buttons. Do not change these ids: the grader relies on them. -->
+        <div class="row g-2 align-items-end mb-3">
+            <div class="col-12 col-sm-6 col-md-4">
+                <label for="numberInput" class="form-label">Enter a number</label>
+                <input type="text" id="numberInput" class="form-control" placeholder="Enter a number">
+            </div>
+            <div class="col-auto">
+                <button type="button" id="addButton" class="btn btn-primary">Add number</button>
+            </div>
+            <div class="col-auto">
+                <button type="button" id="analyzeButton" class="btn btn-success">Analyze numbers</button>
+            </div>
+        </div>
+
+        <!-- Error messages go here -->
+        <p id="errorMessage" class="text-danger fw-bold" role="alert"></p>
+
+        <h2 class="h4">Numbers</h2>
+        <!-- Each number the user adds becomes an <li> in this list -->
+        <ul id="numberList"></ul>
+
+        <h2 class="h4">Results</h2>
+        <p id="sum">Sum: </p>
+        <p id="average">Average: </p>
+        <p id="largest">Largest: </p>
+        <p id="smallest">Smallest: </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

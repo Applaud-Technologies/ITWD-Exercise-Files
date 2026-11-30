@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tippy Toes Dance Studio</title>
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <!-- Step 1: Banner -->
+    <header class="banner">
+        <img src="logo.png" alt="Tippy Toes Dance Studio logo: a ballerina dancing on pointe">
+        <h1>Tippy Toes Dance Studio</h1>
+    </header>
+
+    <main>
+        <!-- Step 2: Welcome -->
+        <section id="welcome">
+            <h2>Welcome</h2>
+            <p>Welcome to Tippy Toes Dance Studio, where dreams take flight and passion for dance comes alive!
+                We are a premier dance studio dedicated to nurturing the love of movement in dancers of all ages
+                and skill levels. Whether you're a tiny twirler exploring the magic of ballet or a seasoned performer
+                perfecting your techniques, Tippy Toes is the place where every step becomes a masterpiece.</p>
+        </section>
+
+        <!-- Step 3: Class Offerings -->
+        <section id="classes">
+            <h2>Our Classes</h2>
+            <p>We offer a diverse range of dance classes designed to cater to the unique interests and aspirations of
+                our students. We believe in the importance of providing a well-rounded dance education, allowing dancers
+                to explore different styles and broaden their horizons. Our class offerings include:</p>
+            <ul>
+                <li>Classical Ballet</li>
+                <li>Contemporary Dance</li>
+                <li>Tap</li>
+            </ul>
+        </section>
+
+        <!-- Step 4: Open Classes Table -->
+        <section id="schedule">
+            <h2>Open Classes</h2>
+            <p>We are thrilled to offer both private and open-to-the-public classes, providing you with the flexibility
+                to join a class whenever you'd like (subject to availability, of course!).</p>
+            <p>Whether you're a seasoned dancer looking for a new challenge or a beginner taking your first steps, we invite
+                you to join us at one of our upcoming open classes:</p>
+            <table id="sessions">
+                <thead>
+                    <tr>
+                        <th>Class</th>
+                        <th>Meeting Time</th>
+                        <th>Cost</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Children's Ballet</td>
+                        <td>M, W, F 6:00pm - 6:45pm</td>
+                        <td>$25.00 per session</td>
+                    </tr>
+                    <tr>
+                        <td>Children's Contemporary</td>
+                        <td>T, Th 6:30pm - 7:30pm</td>
+                        <td>$30.00 per session</td>
+                    </tr>
+                    <tr>
+                        <td>Adult Tap</td>
+                        <td>M, W, F 8:00pm - 9:00pm</td>
+                        <td>$30.00 per session</td>
+                    </tr>
+                    <tr>
+                        <td>Adult Contemporary</td>
+                        <td>T, Th 8:00pm - 9:00pm</td>
+                        <td>$30.00 per session</td>
+                    </tr>
+                    <tr>
+                        <td>Adult Ballet</td>
+                        <td>M, T, W, Th, F 4:30pm - 5:15pm</td>
+                        <td>$25.00 per session</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Step 5: Sign-up Form -->
+        <section id="signup">
+            <h2>Sign Up</h2>
+            <p>If you would like to sign up for one of our open sessions, please fill out the form below.</p>
+            <form id="signup-form">
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-row">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-row">
+                    <label for="age">Dancer's Age</label>
+                    <input type="number" id="age" name="age" min="4" max="99" required>
+                </div>
+                <div class="form-row">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-row">
+                    <label for="experience">Dancer's Experience</label>
+                    <select id="experience" name="experience">
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <fieldset>
+                    <legend>Classes Interested In (choose 1 or more)</legend>
+                    <input type="checkbox" id="class-ballet" name="classes" value="ballet">
+                    <label for="class-ballet">Ballet</label>
+                    <input type="checkbox" id="class-contemporary" name="classes" value="contemporary">
+                    <label for="class-contemporary">Contemporary</label>
+                    <input type="checkbox" id="class-tap" name="classes" value="tap">
+                    <label for="class-tap">Tap</label>
+                </fieldset>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

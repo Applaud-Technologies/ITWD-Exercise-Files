@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tables</title>
+    <style>
+        /* Tables have no borders by default. This rule adds them so you can see the cells. */
+        th, td {
+            border: 1px solid black;
+            padding: 4px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Table Examples</h1>
+        <p>Examples to go with the HTML Tables lesson. Open this file in VS Code to see the HTML.</p>
+    </header>
+    <main>
+        <h2>Standard Table</h2>
+        <table>
+            <tr>
+                <td>Row 1, Column 1</td>
+                <td>Row 1, Column 2</td>
+                <td>Row 1, Column 3</td>
+            </tr>
+            <tr>
+                <td>Row 2, Column 1</td>
+                <td>Row 2, Column 2</td>
+                <td>Row 2, Column 3</td>
+            </tr>
+        </table>
+
+        <h2>Table Headers</h2>
+        <table>
+            <tr>
+                <td></td>
+                <th scope="col">Q1</th>
+                <th scope="col">Q2</th>
+                <th scope="col">Q3</th>
+                <th scope="col">Q4</th>
+            </tr>
+            <tr>
+                <th scope="row">Electronics</th>
+                <td>$35M</td>
+                <td>$33M</td>
+                <td>$37M</td>
+                <td>$40M</td>
+            </tr>
+            <tr>
+                <th scope="row">Clothing</th>
+                <td>$20M</td>
+                <td>$23M</td>
+                <td>$18M</td>
+                <td>$27M</td>
+            </tr>
+            <tr>
+                <th scope="row">Furniture</th>
+                <td>$15M</td>
+                <td>$17M</td>
+                <td>$13M</td>
+                <td>$15M</td>
+            </tr>
+        </table>
+
+        <h2>Rowspan</h2>
+        <table>
+            <tr>
+                <th scope="col">Element</th>
+                <th scope="col">Spell</th>
+            </tr>
+            <tr>
+                <th scope="row" rowspan="2">Fire</th>
+                <td>Burning Palm</td>
+            </tr>
+            <tr>
+                <td>Fireball</td>
+            </tr>
+            <tr>
+                <th scope="row" rowspan="3">Water</th>
+                <td>Healing Rain</td>
+            </tr>
+            <tr>
+                <td>Ice Block</td>
+            </tr>
+            <tr>
+                <td>Frost Orb</td>
+            </tr>
+        </table>
+
+        <h2>Colspan</h2>
+        <table>
+            <tr>
+                <td></td>
+                <th scope="col">Q1</th>
+                <th scope="col">Q2</th>
+                <th scope="col">Q3</th>
+                <th scope="col">Q4</th>
+            </tr>
+            <tr>
+                <th scope="row">Electronics</th>
+                <td>$35M</td>
+                <td>$33M</td>
+                <td>$37M</td>
+                <td>$40M</td>
+            </tr>
+            <tr>
+                <th scope="row">Clothing</th>
+                <td>$20M</td>
+                <td>$23M</td>
+                <td>$18M</td>
+                <td>$27M</td>
+            </tr>
+            <tr>
+                <th scope="row">Furniture</th>
+                <td>$15M</td>
+                <td>$17M</td>
+                <td>$13M</td>
+                <td>$15M</td>
+            </tr>
+            <tr>
+                <th scope="row" colspan="4">Total Revenue:</th>
+                <td>$293M</td>
+            </tr>
+        </table>
+
+        <h2>Colgroup</h2>
+        <table>
+            <colgroup>
+                <col>
+                <col style="background-color: pink">
+                <col span="4">
+                <col style="background-color: lightgreen" span="2">
+            </colgroup>
+            <tr>
+                <td></td>
+                <th scope="col">M</th>
+                <th scope="col">T</th>
+                <th scope="col">W</th>
+                <th scope="col">R</th>
+                <th scope="col">F</th>
+                <th scope="col">S</th>
+                <th scope="col">S</th>
+            </tr>
+            <tr>
+                <th scope="row">Week 1</th>
+                <td>Assessment</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th scope="row">Week 2</th>
+                <td>Assessment</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th scope="row">Week 3</th>
+                <td>Assessment</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td>Learning</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+
+        <h2>Caption, Head, Body, and Footer</h2>
+        <table>
+            <caption>Revenue by department</caption>
+            <thead>
+                <tr>
+                    <td></td>
+                    <th scope="col">Q1</th>
+                    <th scope="col">Q2</th>
+                    <th scope="col">Q3</th>
+                    <th scope="col">Q4</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Electronics</th>
+                    <td>$35M</td>
+                    <td>$33M</td>
+                    <td>$37M</td>
+                    <td>$40M</td>
+                </tr>
+                <tr>
+                    <th scope="row">Clothing</th>
+                    <td>$20M</td>
+                    <td>$23M</td>
+                    <td>$18M</td>
+                    <td>$27M</td>
+                </tr>
+                <tr>
+                    <th scope="row">Furniture</th>
+                    <td>$15M</td>
+                    <td>$17M</td>
+                    <td>$13M</td>
+                    <td>$15M</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th scope="row" colspan="4">Total Revenue:</th>
+                    <td>$293M</td>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+</body>
+</html>

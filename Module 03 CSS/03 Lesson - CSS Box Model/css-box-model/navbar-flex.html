@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flexbox Navbar</title>
+    <style>
+      .navbar {
+        display: flex;
+        gap: 1em;
+        list-style: none;
+        padding: 0;
+      }
+
+      .navbar li a {
+        text-decoration: none;
+      }
+
+      .toolbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.5em 1em;
+        background-color: #eeeeee;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Flexbox</h1>
+
+    <h2>A navigation bar from a list</h2>
+    <ul class="navbar">
+      <li><a href="#">Link 1</a></li>
+      <li><a href="#">Link 2</a></li>
+      <li><a href="#">Link 3</a></li>
+    </ul>
+
+    <h2>justify-content and align-items</h2>
+    <div class="toolbar">
+      <strong>My Site</strong>
+      <span>Middle item</span>
+      <button type="button">Sign in</button>
+    </div>
+  </body>
+</html>

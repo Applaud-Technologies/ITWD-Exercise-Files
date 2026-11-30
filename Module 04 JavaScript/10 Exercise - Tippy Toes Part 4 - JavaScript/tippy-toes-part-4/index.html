@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tippy Toes Dance Studio</title>
+    <!-- Bootstrap first, then our own stylesheet so our rules can override Bootstrap's -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <header>
+        <!-- Navbar: collapses into a menu button on small screens -->
+        <nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="logo.png" alt="" class="brand-logo me-2">
+                    Tippy Toes
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav"
+                    aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="main-nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#classes">Classes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#schedule">Open Classes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#signup">Sign Up</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero: built from Bootstrap utility classes -->
+        <div class="hero py-5 text-center">
+            <div class="container">
+                <img src="logo.png" alt="Tippy Toes Dance Studio logo: a ballerina dancing on pointe" class="hero-logo mb-3">
+                <h1 class="display-4 fw-bold">Tippy Toes Dance Studio</h1>
+                <p class="lead mb-4">Where every step becomes a masterpiece.</p>
+                <a class="btn btn-dark btn-lg" href="#signup">Sign up for an open class</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-4">
+        <section id="welcome" class="mb-5">
+            <h2 class="section-title">Welcome</h2>
+            <p>Welcome to Tippy Toes Dance Studio, where dreams take flight and passion for dance comes alive!
+                We are a premier dance studio dedicated to nurturing the love of movement in dancers of all ages
+                and skill levels. Whether you're a tiny twirler exploring the magic of ballet or a seasoned performer
+                perfecting your techniques, Tippy Toes is the place where every step becomes a masterpiece.</p>
+        </section>
+
+        <section id="classes" class="mb-5">
+            <h2 class="section-title">Our Classes</h2>
+            <p>We offer a diverse range of dance classes designed to cater to the unique interests and aspirations of
+                our students. We believe in the importance of providing a well-rounded dance education, allowing dancers
+                to explore different styles and broaden their horizons. Our class offerings include:</p>
+            <!-- One card per class: full width on phones, three across from the md breakpoint up -->
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Classical Ballet</h3>
+                            <p class="card-text">Grace, posture and technique, from your first pli&eacute; to pointe work.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Contemporary Dance</h3>
+                            <p class="card-text">Expressive, flowing movement that blends ballet, modern and jazz.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Tap</h3>
+                            <p class="card-text">Rhythm you can hear: learn to make music with your feet.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="mb-5">
+            <h2 class="section-title">Open Classes</h2>
+            <p>We are thrilled to offer both private and open-to-the-public classes, providing you with the flexibility
+                to join a class whenever you'd like (subject to availability, of course!).</p>
+            <p>Whether you're a seasoned dancer looking for a new challenge or a beginner taking your first steps, we invite
+                you to join us at one of our upcoming open classes:</p>
+            <!-- table-responsive lets the table scroll sideways on a narrow phone instead of breaking the page -->
+            <div class="table-responsive">
+                <table id="sessions" class="table table-striped">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Class</th>
+                            <th>Meeting Time</th>
+                            <th>Cost</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Children's Ballet</td>
+                            <td>M, W, F 6:00pm - 6:45pm</td>
+                            <td>$25.00 per session</td>
+                        </tr>
+                        <tr>
+                            <td>Children's Contemporary</td>
+                            <td>T, Th 6:30pm - 7:30pm</td>
+                            <td>$30.00 per session</td>
+                        </tr>
+                        <tr>
+                            <td>Adult Tap</td>
+                            <td>M, W, F 8:00pm - 9:00pm</td>
+                            <td>$30.00 per session</td>
+                        </tr>
+                        <tr>
+                            <td>Adult Contemporary</td>
+                            <td>T, Th 8:00pm - 9:00pm</td>
+                            <td>$30.00 per session</td>
+                        </tr>
+                        <tr>
+                            <td>Adult Ballet</td>
+                            <td>M, T, W, Th, F 4:30pm - 5:15pm</td>
+                            <td>$25.00 per session</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="signup" class="mb-5">
+            <h2 class="section-title">Sign Up</h2>
+            <p>If you would like to sign up for one of our open sessions, please fill out the form below.</p>
+            <form id="signup-form" class="card card-body bg-light">
+                <div class="row g-3">
+                    <div class="col-12 col-md-6">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" name="name" class="form-control" required>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <label for="age" class="form-label">Dancer's Age</label>
+                        <input type="number" id="age" name="age" class="form-control" min="4" max="99" required>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <label for="phone" class="form-label">Phone</label>
+                        <input type="tel" id="phone" name="phone" class="form-control">
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <label for="experience" class="form-label">Dancer's Experience</label>
+                        <select id="experience" name="experience" class="form-select">
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+                    <fieldset class="col-12">
+                        <legend class="form-label fs-6">Classes Interested In (choose 1 or more)</legend>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="class-ballet" name="classes" value="ballet">
+                            <label class="form-check-label" for="class-ballet">Ballet</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="class-contemporary" name="classes" value="contemporary">
+                            <label class="form-check-label" for="class-contemporary">Contemporary</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="class-tap" name="classes" value="tap">
+                            <label class="form-check-label" for="class-tap">Tap</label>
+                        </div>
+                    </fieldset>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary btn-lg">Submit</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">Tippy Toes Dance Studio, a fictional studio built for the ITWD course.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

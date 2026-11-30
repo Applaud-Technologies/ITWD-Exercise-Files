@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Styling Images</title>
+    <style>
+      .frame {
+        width: 300px;
+        border: 2px solid blue;
+        padding: 5px;
+        margin-bottom: 1em;
+      }
+
+      .responsive {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .thumb {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+      }
+
+      .squashed {
+        width: 100%;
+        height: 150px;
+      }
+
+      .flex-row {
+        display: flex;
+        gap: 1em;
+        width: 600px;
+        border: 2px solid blue;
+        padding: 5px;
+        margin-bottom: 1em;
+      }
+
+      .flex-row img {
+        width: 200px;
+      }
+
+      .flex-row p {
+        height: 300px;
+        margin: 0;
+      }
+
+      .no-stretch {
+        align-items: flex-start;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Images</h1>
+
+    <p>1. This div isn't wide enough for the image's natural size:</p>
+    <div class="frame">
+      <img src="assets/flowers.jpg" alt="Purple flowers">
+    </div>
+
+    <p>2. The same div with <code>max-width: 100%; height: auto;</code> on the image:</p>
+    <div class="frame">
+      <img class="responsive" src="assets/flowers.jpg" alt="Purple flowers">
+    </div>
+
+    <p>3. A fixed 150px-tall box with <code>width: 100%; height: 150px;</code> only (squashed):</p>
+    <div class="frame">
+      <img class="squashed" src="assets/flowers.jpg" alt="Purple flowers">
+    </div>
+
+    <p>4. The same box with <code>object-fit: cover;</code> added (cropped, not squashed):</p>
+    <div class="frame">
+      <img class="thumb" src="assets/flowers.jpg" alt="Purple flowers">
+    </div>
+
+    <p>5. An image in a flex row next to a tall paragraph gets stretched to the row's height:</p>
+    <div class="flex-row">
+      <img src="assets/flowers.jpg" alt="Purple flowers">
+      <p>This paragraph is 300px tall, so the flex row is 300px tall, and the image is stretched to match.</p>
+    </div>
+
+    <p>6. The same row with <code>align-items: flex-start;</code> keeps the image's shape:</p>
+    <div class="flex-row no-stretch">
+      <img src="assets/flowers.jpg" alt="Purple flowers">
+      <p>This paragraph is 300px tall, but the image keeps its own height.</p>
+    </div>
+  </body>
+</html>

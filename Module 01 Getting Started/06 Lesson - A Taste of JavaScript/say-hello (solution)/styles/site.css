@@ -1,0 +1,12 @@
+input[type="text"] {
+  border: 2px solid blue;
+}
+
+input[type="text"]:focus {
+  background-color: yellow;
+}
+
+#greeting {
+  font-size: 24px;
+  color: green;
+}

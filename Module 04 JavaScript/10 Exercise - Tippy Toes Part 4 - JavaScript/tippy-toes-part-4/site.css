@@ -1,0 +1,31 @@
+/* Tippy Toes Dance Studio styles
+   Bootstrap does most of the work now. This file only adds the studio's own look. */
+
+/* Small logo in the navbar */
+.brand-logo {
+    height: 40px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 2px;
+}
+
+/* Hero banner keeps the aquamarine color from Part 2 */
+.hero {
+    background-color: #7fffd4;
+}
+
+.hero-logo {
+    height: 150px;
+}
+
+.hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Section headings in the studio's teal */
+.section-title {
+    color: #00695c;
+    border-bottom: 2px solid #7fffd4;
+    padding-bottom: 0.25rem;
+    margin-bottom: 1rem;
+}

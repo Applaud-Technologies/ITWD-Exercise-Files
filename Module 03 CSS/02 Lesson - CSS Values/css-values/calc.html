@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculations</title>
+    <style>
+      .bar {
+        background-color: #2e8b57;
+        color: white;
+        padding: 0.5em;
+        margin-bottom: 1em;
+      }
+
+      .offset {
+        width: calc(20% + 100px);
+      }
+
+      .almost-full {
+        width: calc(100% - 4rem);
+      }
+
+      .clamped {
+        font-size: clamp(1rem, 4vw, 2.5rem);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Calculations</h1>
+    <p>Resize the browser window and watch each bar.</p>
+
+    <div class="bar offset">calc(20% + 100px)</div>
+    <div class="bar almost-full">calc(100% - 4rem)</div>
+    <div class="bar clamped">clamp(1rem, 4vw, 2.5rem): my text grows with the window, within limits</div>
+  </body>
+</html>

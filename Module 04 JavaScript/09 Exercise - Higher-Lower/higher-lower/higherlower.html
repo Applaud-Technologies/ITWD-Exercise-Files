@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higher Lower</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <main class="container py-4">
+        <h1>Higher Lower</h1>
+        <p>I'm thinking of a number between 1 and 20. Can you guess it?</p>
+        <form id="guess-form" class="row g-2 align-items-end mb-3">
+            <div class="col-sm-6 col-md-4">
+                <label for="guess" class="form-label">Your guess</label>
+                <input type="number" id="guess" class="form-control">
+            </div>
+            <div class="col-auto">
+                <button type="submit" class="btn btn-primary">Guess</button>
+            </div>
+        </form>
+        <p id="message" class="fs-5" aria-live="polite"></p>
+        <h2 class="h5">Your guesses</h2>
+        <ul id="guess-list"></ul>
+    </main>
+    <script src="higherlower.js"></script>
+</body>
+</html>

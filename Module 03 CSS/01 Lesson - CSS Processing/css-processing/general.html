@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>General Sibling Combinator</title>
+    <style>
+      .disclaimer ~ p {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Not red colored.</p>
+
+    <div class="disclaimer">
+      <p>Not red colored.</p>
+      <div>
+        <p>Not red colored.</p>
+      </div>
+    </div>
+
+    <p>This would be red colored. It is a following sibling.</p>
+    <p>This would be red colored. It is a following sibling.</p>
+  </body>
+</html>

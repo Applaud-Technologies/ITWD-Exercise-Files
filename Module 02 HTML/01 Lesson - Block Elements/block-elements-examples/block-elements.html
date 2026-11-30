@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Block Elements</title>
+    <style>
+        .warning {
+            border: 1px solid red;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Block Elements</h1>
+        <p>Examples to go with the Block Elements lesson. Open this file in VS Code to see the HTML.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Headings</h2>
+            <h1>Heading 1</h1>
+            <h2>Heading 2</h2>
+            <h3>Heading 3</h3>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+            <p>(A real page has only one h1. We show all six levels here so you can compare their default sizes.)</p>
+        </section>
+
+        <section>
+            <h2>Paragraphs and Divisions</h2>
+            <p>This is a paragraph of content.</p>
+            <div class="warning">
+                <p>This is a div with a paragraph inside. The div is styled with CSS to have a red border.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Preformatted Text</h2>
+            <pre>
+The pre element keeps every space and line break, so it is
+handy for showing code, like this CSS rule:
+
+.warning {
+    border: 1px solid red;
+    padding: 5px;
+}
+            </pre>
+        </section>
+
+        <section>
+            <h2>Block Quotation</h2>
+            <figure>
+                <blockquote cite="https://www.goodreads.com/quotes/tag/programming">
+                    <p>Any fool can write code that a computer can understand. Good programmers write code that humans can understand.</p>
+                </blockquote>
+                <figcaption>— Martin Fowler</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Lists</h2>
+            <p>Unordered lists use bullet points. You can put a list inside a list item to create subitems.</p>
+            <ul>
+                <li>Item 1</li>
+                <li>Item 2
+                    <ul>
+                        <li>Subitem 1</li>
+                    </ul>
+                </li>
+            </ul>
+            <p>Ordered lists use numbers. You can put a list inside a list item to create subitems.</p>
+            <ol>
+                <li>Item 1</li>
+                <li>Item 2
+                    <ol>
+                        <li>Subitem 1</li>
+                    </ol>
+                </li>
+            </ol>
+            <p>Description lists pair terms with their descriptions (the descriptions are indented).</p>
+            <dl>
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language</dd>
+
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Figures</h2>
+            <p>A figure groups self-contained content with its caption.</p>
+            <figure>
+                <pre>
+Roses are red.
+Violets are blue.
+I can't rhyme.
+Banana.
+                </pre>
+                <figcaption>A failed attempt at a poem</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Fieldset</h2>
+            <fieldset>
+                <legend>What is your favorite color?</legend>
+
+                <input type="radio" id="blue" name="color">
+                <label for="blue">Blue</label><br>
+
+                <input type="radio" id="green" name="color">
+                <label for="green">Green</label><br>
+
+                <input type="radio" id="red" name="color">
+                <label for="red">Red</label>
+            </fieldset>
+        </section>
+
+        <aside>
+            <h2>Did You Know?</h2>
+            <p>This page uses header, main, section, aside, and footer elements. They look like plain divs, but screen readers use them as landmarks.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <address>Questions? Email <a href="mailto:help@example.com">help@example.com</a></address>
+    </footer>
+</body>
+</html>
